@@ -17,6 +17,7 @@ Aplicación para **Android** desarrollada con **Flutter + Dart** para descargar 
 | **Instagram** | `MP4` (Reels y videos en carrusel HD), `JPG`, **Carruseles** |
 | **Facebook** | `MP4` (HD/SD), `MP3`, `JPG` (fotos únicas y carruseles) |
 | **TikTok** | `MP4` (HD sin marca de agua), `MP3`, `JPG` (carruseles de fotos) |
+| **Pinterest** | `JPG`, `PNG`, `MP4`, **GIFs**, **Carruseles** |
 
 ---
 
